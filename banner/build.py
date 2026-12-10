@@ -40,6 +40,7 @@ PALETTES = {
         grid="#8B949E",
         grid_op="0.11",
         name="#F0F6FC",
+        sub_bright="#A8B3C1",
         muted="#8B949E",
         dim="#6E7681",
         accent="#D97757",      # warm terracotta
@@ -66,6 +67,7 @@ PALETTES = {
         grid="#78716C",
         grid_op="0.13",
         name="#1C1917",
+        sub_bright="#44403C",
         muted="#57534E",
         dim="#78716C",
         accent="#B4532F",      # deep terracotta
@@ -266,7 +268,7 @@ def header(p):
 
     <text x="44" y="118" font-family="{SANS}" font-size="62" font-weight="600" letter-spacing="-1.6" fill="{p["name"]}">Kishor Hange{intro(0.1, 0.8, 7)}</text>
     <text x="44" y="153" font-family="{SANS}" font-size="20" font-weight="500" fill="{p["muted"]}">Forward Deployed · ML &amp; AI Engineer{intro(0.22, 0.8, 5)}</text>
-    <text x="44" y="180" font-family="{SANS}" font-size="15" fill="{p["dim"]}">E2open · Bengaluru · ~4 YOE{intro(0.32, 0.7, 3)}</text>
+    <text x="44" y="180" font-family="{SANS}" font-size="15" fill="{p["sub_bright"]}">E2open · Bengaluru · ~4 YOE{intro(0.32, 0.7, 3)}</text>
 
     <!-- smooth animated gradient accent underline sweep -->
     <rect x="44" y="198" width="144" height="2.5" rx="1.25" fill="url(#accentBase)"/>
@@ -276,8 +278,8 @@ def header(p):
       </rect>
     </g>
 
-    <text class="topics" x="44" y="246" font-family="{MONO}" font-size="10.5" letter-spacing="0.3" fill="{p["muted"]}">Enterprise Agents (MCP) · Hybrid RAG</text>
-    <text class="topics" x="44" y="264" font-family="{MONO}" font-size="10.5" letter-spacing="0.3" fill="{p["dim"]}">LLM Evals · Inference &amp; Distributed Training</text>
+    <text class="topics" x="44" y="246" font-family="{MONO}" font-size="10.5" letter-spacing="0.3" fill="{p["sub_bright"]}">Enterprise Agents (MCP) · Hybrid RAG</text>
+    <text class="topics" x="44" y="264" font-family="{MONO}" font-size="10.5" letter-spacing="0.3" fill="{p["sub_bright"]}">LLM Evals · Inference &amp; Distributed Training</text>
 
     <!-- right glassmorphic AI Systems Topology + Live Telemetry panel -->
     <rect x="506" y="20" width="430" height="256" rx="14" fill="{p["glass_bg"]}" fill-opacity="{p["glass_op"]}"/>
@@ -691,7 +693,7 @@ def kpi(p):
     cards = [
         ("−38%", "Inference Latency", "ONNX Runtime &amp; Optimum · E2open", p["accent"]),
         ("+9.5%", "Classifier Accuracy", "Word2Vec + RF &amp; Fine-Tuned BERT · E2open", p["cyan"]),
-        ("CPython", "Open-Source Contributor", "Merged python/cpython#148978 · Production AI/ML", p["emerald"]),
+        ("CPython", "Open-Source Contributor", "Merged python/cpython#148978", p["emerald"]),
     ]
     cw, ch, gap = 308, 112, 16
     xs = [2, 2 + cw + gap, 2 + 2 * (cw + gap)]
@@ -741,6 +743,106 @@ def kpi(p):
 {chr(10).join(defs)}
   </defs>
 {chr(10).join(blocks)}
+</svg>
+"""
+
+
+# ----------------------------------------------- 5b. PRODUCTION IMPACT BENTO
+def impact_bento(p):
+    W, H = 960, 198
+    items = [
+        (
+            "−38% Latency",
+            "Production ML Inference",
+            "Quantization &amp; pruning via ONNX Runtime",
+            "&amp; Hugging Face Optimum · E2open",
+            p["accent"],
+        ),
+        (
+            "+9.5% Accuracy",
+            "Document Classification",
+            "Word2Vec + Random Forest &amp; fine-tuned",
+            "BERT classification pipelines · E2open",
+            p["cyan"],
+        ),
+        (
+            "CPython #148978",
+            "Open-Source &amp; AI Systems",
+            "Merged python/cpython contributor",
+            "alongside production MCP &amp; RAG systems",
+            p["emerald"],
+        ),
+    ]
+    cw, ch, gap = 292, 128, 18
+    xs = [24, 24 + cw + gap, 24 + 2 * (cw + gap)]  # 24, 334, 644 -> ends at 936
+    top_y = 54
+    defs = []
+    cols = []
+
+    for i, (x, (metric, title, l1, l2, color)) in enumerate(zip(xs, items)):
+        b = i * 2.1
+        defs.append(
+            f'    <clipPath id="impCol{i}"><rect x="{x}" y="{top_y}" width="{cw}" height="{ch}" rx="12"/></clipPath>\n'
+            f'    <radialGradient id="impGlow{i}">\n'
+            f'      <stop offset="0" stop-color="{color}" stop-opacity="0.22"/>\n'
+            f'      <stop offset="1" stop-color="{color}" stop-opacity="0"/>\n'
+            f'    </radialGradient>\n'
+            f'    <linearGradient id="impSweep{i}" x1="0" y1="0" x2="1" y2="0">\n'
+            f'      <stop offset="0" stop-color="{color}" stop-opacity="0"/>\n'
+            f'      <stop offset="0.5" stop-color="{color}" stop-opacity="0.9"/>\n'
+            f'      <stop offset="1" stop-color="{color}" stop-opacity="0"/>\n'
+            f'    </linearGradient>'
+        )
+        cols.append(
+            f'    <g>\n'
+            f'      <rect x="{x}" y="{top_y}" width="{cw}" height="{ch}" rx="12" fill="{p["card_surface"]}"/>\n'
+            f'      <g clip-path="url(#impCol{i})">\n'
+            f'        <circle cx="{x + cw - 20}" cy="{top_y + 18}" r="66" fill="url(#impGlow{i})" opacity="0.34">\n'
+            f'          <animate attributeName="opacity" values="0.20;0.58;0.20" dur="7.2s" begin="{b:.1f}s" repeatCount="indefinite" calcMode="spline" keySplines="{EASE_SINE};{EASE_SINE}"/>\n'
+            f'        </circle>\n'
+            f'        <rect x="{x - 86}" y="{top_y}" width="86" height="2" fill="url(#impSweep{i})">\n'
+            f'          <animate attributeName="x" values="{x - 86};{x + cw + 20};{x + cw + 20}" keyTimes="0;0.42;1" dur="6.8s" begin="{b:.1f}s" repeatCount="indefinite" calcMode="spline" keySplines="{EASE_SINE};0 0 1 1"/>\n'
+            f'        </rect>\n'
+            f'        <rect x="{x}" y="{top_y}" width="3.5" height="{ch}" rx="1.75" fill="{color}" opacity="0.9"/>\n'
+            f'        <text x="{x + 18}" y="{top_y + 34}" font-family="{SANS}" font-size="21" font-weight="600" letter-spacing="-0.5" fill="{color}">{metric}</text>\n'
+            f'        <text x="{x + 18}" y="{top_y + 58}" font-family="{SANS}" font-size="13" font-weight="600" fill="{p["name"]}">{title}</text>\n'
+            f'        <text x="{x + 18}" y="{top_y + 84}" font-family="{SANS}" font-size="11.4" fill="{p["sub_bright"]}">{l1}</text>\n'
+            f'        <text x="{x + 18}" y="{top_y + 102}" font-family="{SANS}" font-size="11.4" fill="{p["sub_bright"]}">{l2}</text>\n'
+            f'      </g>\n'
+            f'      <rect x="{x}" y="{top_y}" width="{cw}" height="{ch}" rx="12" fill="none" stroke="{p["border"]}" stroke-width="1"/>\n'
+            f'    </g>'
+        )
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
+  <title id="t">Production Impact and Experience — E2open Software Engineer (~4 YOE): -38% ML inference latency, +9.5% document classifier accuracy, and merged CPython #148978 contributor.</title>
+  <style>
+    @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
+  </style>
+  <defs>
+    <clipPath id="impOuterClip">
+      <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14"/>
+    </clipPath>
+{chr(10).join(defs)}
+  </defs>
+
+  <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" fill="{p["card_bg"]}" fill-opacity="{p["card_op"]}"/>
+
+  <g clip-path="url(#impOuterClip)">
+    <text x="24" y="30" font-family="{MONO}" font-size="10.2" font-weight="600" letter-spacing="1.4" fill="{p["muted"]}">PRODUCTION IMPACT &amp; EXPERIENCE</text>
+    <g>
+      <circle cx="716" cy="26.5" r="3" fill="{p["emerald"]}"/>
+      <circle cx="716" cy="26.5" r="3" fill="none" stroke="{p["emerald"]}" stroke-width="1.1" opacity="0.8">
+        <animate attributeName="r" values="3;8.5;8.5" keyTimes="0;0.55;1" dur="3.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0;0" keyTimes="0;0.55;1" dur="3.0s" repeatCount="indefinite"/>
+      </circle>
+      <text x="936" y="30" text-anchor="end" font-family="{MONO}" font-size="10.2" fill="{p["sub_bright"]}">E2open · Software Engineer · ~4 YOE</text>
+    </g>
+    <line x1="24" y1="42" x2="936" y2="42" stroke="{p["border_subtle"]}" stroke-width="1"/>
+
+{chr(10).join(cols)}
+  </g>
+
+  <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" fill="none" stroke="{p["border"]}" stroke-width="1"/>
 </svg>
 """
 
@@ -797,6 +899,7 @@ if __name__ == "__main__":
             ("header", header),
             ("architecture", architecture),
             ("kpi", kpi),
+            ("impact", impact_bento),
             ("stack", stack_blueprint),
             ("footer", footer),
         ):

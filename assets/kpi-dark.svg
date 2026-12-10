@@ -79,7 +79,7 @@
       <rect x="786" y="15" width="36" height="2.2" rx="1.1" fill="#34D399" opacity="0.85"/>
       <text x="804" y="54" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="-0.6" fill="#34D399">CPython</text>
       <text x="804" y="78" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#F0F6FC">Open-Source Contributor</text>
-      <text x="804" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.7" fill="#8B949E">Merged python/cpython#148978 · Production AI/ML</text>
+      <text x="804" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.7" fill="#8B949E">Merged python/cpython#148978</text>
     </g>
     <rect x="650" y="2" width="308" height="112" rx="14" fill="none" stroke="#30363D" stroke-width="1"/>
   </g>
