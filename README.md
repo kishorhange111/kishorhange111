@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=10">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=10">
-  <img alt="Kishor Hange — Forward Deployed, ML & AI Engineer at E2open, Bengaluru (~4 YOE). Live AI Systems Topology and Production Telemetry." src="./assets/header-light.svg?v=10" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=11">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=11">
+  <img alt="Kishor Hange — AI Engineer, Generative AI and LLMs, at WiseTech Global (formerly E2open), Bengaluru (3.5+ years). Live AI Systems Topology and Production Telemetry." src="./assets/header-light.svg?v=11" width="100%">
 </picture>
 
 <p align="center">
@@ -12,12 +12,12 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-dark.svg?v=5">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/kpi-light.svg?v=5">
-  <img alt="Key Impact: -38% Inference Latency at E2open and +9.5% Classifier Accuracy at E2open." src="./assets/kpi-light.svg?v=5" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-dark.svg?v=6">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/kpi-light.svg?v=6">
+  <img alt="Key Impact: -38% Inference Latency and +9.5% Classifier Accuracy at WiseTech Global." src="./assets/kpi-light.svg?v=6" width="100%">
 </picture>
 
-**Forward Deployed, ML & AI Engineer** at **E2open** (Bengaluru, **~4 YOE**) taking LLM and ML systems from prototype to production — specializing in secure MCP agent platforms, hybrid RAG with automated eval gates, low-latency inference, distributed training, and observable MLOps. Outside production systems, I run controlled multi-seed deep learning experiments (RLVR/GRPO, mechanistic interpretability, grokking, scaling laws, GPU kernels) and report null results as carefully as wins.
+**AI Engineer (Generative AI and LLMs)** at **WiseTech Global** (formerly E2open), Bengaluru, with **3.5+ years** taking LLM and ML systems from prototype to production — specializing in secure MCP agent platforms, hybrid RAG with automated eval gates, low-latency inference, distributed training, and observable MLOps. Outside production systems, I run controlled multi-seed deep learning experiments (RLVR/GRPO, mechanistic interpretability, grokking, scaling laws, GPU kernels) and report null results as carefully as wins.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg?v=1">
@@ -29,10 +29,10 @@
 
 ## Flagship Systems
 
-> Hiring manager or recruiter? Open the [**Portfolio Competency Map**](./PORTFOLIO_MAP.md) for a 60-second role-based guide across **FDE**, **AI Engineer**, **ML Systems**, **Research**, and **MLOps**.
+> Hiring manager or recruiter? Open the [**Portfolio Competency Map**](./PORTFOLIO_MAP.md) for a 60-second role-based guide across **AI / LLM Engineer**, **AI Agents**, **ML Systems**, **Research**, and **MLOps**.
 
 <p align="center">
-  <a href="https://github.com/kishorhange111/enterprise-mcp-agent-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-1-dark.svg?v=1"><source media="(prefers-color-scheme: light)" srcset="./assets/card-1-light.svg?v=1"><img alt="enterprise-mcp-agent-platform — FDE MCP Platform" src="./assets/card-1-light.svg?v=1" width="49.2%"></picture></a>&nbsp;<a href="https://github.com/kishorhange111/production-rag-service"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-2-dark.svg?v=1"><source media="(prefers-color-scheme: light)" srcset="./assets/card-2-light.svg?v=1"><img alt="production-rag-service — Production Hybrid RAG" src="./assets/card-2-light.svg?v=1" width="49.2%"></picture></a>
+  <a href="https://github.com/kishorhange111/enterprise-mcp-agent-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-1-dark.svg?v=2"><source media="(prefers-color-scheme: light)" srcset="./assets/card-1-light.svg?v=2"><img alt="enterprise-mcp-agent-platform — AI Agents, MCP Platform" src="./assets/card-1-light.svg?v=2" width="49.2%"></picture></a>&nbsp;<a href="https://github.com/kishorhange111/production-rag-service"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-2-dark.svg?v=1"><source media="(prefers-color-scheme: light)" srcset="./assets/card-2-light.svg?v=1"><img alt="production-rag-service — Production Hybrid RAG" src="./assets/card-2-light.svg?v=1" width="49.2%"></picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/kishorhange111/llm-evaluation-harness"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-3-dark.svg?v=1"><source media="(prefers-color-scheme: light)" srcset="./assets/card-3-light.svg?v=1"><img alt="llm-evaluation-harness — LLM Evaluation" src="./assets/card-3-light.svg?v=1" width="49.2%"></picture></a>&nbsp;<a href="https://github.com/kishorhange111/llm-inference-optimization"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-4-dark.svg?v=1"><source media="(prefers-color-scheme: light)" srcset="./assets/card-4-light.svg?v=1"><img alt="llm-inference-optimization — Inference Optimization" src="./assets/card-4-light.svg?v=1" width="49.2%"></picture></a>
@@ -43,12 +43,12 @@
 
 ---
 
-## Production Impact @ E2open
+## Production Impact @ WiseTech Global (formerly E2open)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg?v=2">
-  <img alt="Production Impact and Experience — E2open Software Engineer (~4 YOE): -38% ML inference latency and +9.5% document classifier accuracy." src="./assets/impact-light.svg?v=2" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg?v=3">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg?v=3">
+  <img alt="Production Impact and Experience — WiseTech Global Software Engineer (3.5+ years): -38% ML inference latency and +9.5% document classifier accuracy." src="./assets/impact-light.svg?v=3" width="100%">
 </picture>
 
 ---

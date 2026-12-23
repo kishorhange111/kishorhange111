@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 116" role="img" aria-labelledby="t">
-  <title id="t">Key Impact: -38% Inference Latency at E2open and +9.5% Classifier Accuracy at E2open.</title>
+  <title id="t">Key Impact: -38% Inference Latency and +9.5% Classifier Accuracy at WiseTech Global.</title>
   <style>
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
@@ -37,7 +37,7 @@
       <rect x="219" y="15" width="36" height="2.2" rx="1.1" fill="#D97757" opacity="0.85"/>
       <text x="237" y="54" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="-0.6" fill="#D97757">−38%</text>
       <text x="237" y="78" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#F0F6FC">Inference Latency</text>
-      <text x="237" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.7" fill="#8B949E">ONNX Runtime &amp; Optimum · E2open</text>
+      <text x="237" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.7" fill="#8B949E">ONNX Runtime &amp; Optimum · WiseTech Global</text>
     </g>
     <rect x="2" y="2" width="470" height="112" rx="14" fill="none" stroke="#30363D" stroke-width="1"/>
   </g>
@@ -53,7 +53,7 @@
       <rect x="705" y="15" width="36" height="2.2" rx="1.1" fill="#38BDF8" opacity="0.85"/>
       <text x="723" y="54" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="-0.6" fill="#38BDF8">+9.5%</text>
       <text x="723" y="78" text-anchor="middle" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" font-weight="500" fill="#F0F6FC">Classifier Accuracy</text>
-      <text x="723" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.7" fill="#8B949E">Word2Vec + RF &amp; Fine-Tuned BERT · E2open</text>
+      <text x="723" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.7" fill="#8B949E">Word2Vec + RF &amp; Fine-Tuned BERT · WiseTech Global</text>
     </g>
     <rect x="488" y="2" width="470" height="112" rx="14" fill="none" stroke="#30363D" stroke-width="1"/>
   </g>
