@@ -8,14 +8,13 @@
   <a href="https://kishorhange.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/kishorhange/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="./PORTFOLIO_MAP.md">Portfolio Map</a> &nbsp;·&nbsp;
-  <a href="https://github.com/python/cpython/pull/148978">CPython PR #148978</a> &nbsp;·&nbsp;
   <a href="mailto:kishorhange46@gmail.com">Email</a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-dark.svg?v=4">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/kpi-light.svg?v=4">
-  <img alt="Key Impact: -38% Inference Latency at E2open, +9.5% Classifier Accuracy at E2open, and CPython Open-Source Contributor (merged python/cpython#148978)." src="./assets/kpi-light.svg?v=4" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/kpi-dark.svg?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/kpi-light.svg?v=5">
+  <img alt="Key Impact: -38% Inference Latency at E2open and +9.5% Classifier Accuracy at E2open." src="./assets/kpi-light.svg?v=5" width="100%">
 </picture>
 
 **Forward Deployed, ML & AI Engineer** at **E2open** (Bengaluru, **~4 YOE**) taking LLM and ML systems from prototype to production — specializing in secure MCP agent platforms, hybrid RAG with automated eval gates, low-latency inference, distributed training, and observable MLOps. Outside production systems, I run controlled multi-seed deep learning experiments (RLVR/GRPO, mechanistic interpretability, grokking, scaling laws, GPU kernels) and report null results as carefully as wins.
@@ -47,9 +46,9 @@
 ## Production Impact @ E2open
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg?v=1">
-  <img alt="Production Impact and Experience — E2open Software Engineer (~4 YOE): -38% ML inference latency, +9.5% document classifier accuracy, and merged CPython #148978 contributor." src="./assets/impact-light.svg?v=1" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/impact-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/impact-light.svg?v=2">
+  <img alt="Production Impact and Experience — E2open Software Engineer (~4 YOE): -38% ML inference latency and +9.5% document classifier accuracy." src="./assets/impact-light.svg?v=2" width="100%">
 </picture>
 
 ---
@@ -168,11 +167,10 @@
 </details>
 
 <details>
-<summary><strong>Open Source Contributions (CPython, Sphinx)</strong></summary>
+<summary><strong>Open Source Contributions (Sphinx)</strong></summary>
 
 | Project | PR | Status & Summary |
 |---|---|---|
-| **python/cpython** | [**#148978**](https://github.com/python/cpython/pull/148978) | **Merged** — `gh-148849: Deprecate http.cookies.BaseCookie.js_output()` |
 | **sphinx-doc/sphinx** | [**#14421**](https://github.com/sphinx-doc/sphinx/pull/14421) | **Open** — `Fix #2835: Trigger rebuild when theme files change` |
 
 </details>
