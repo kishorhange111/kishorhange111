@@ -212,7 +212,7 @@ def header(p):
     a0, a1 = p["aurora_op"]
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
-  <title id="t">Kishor Hange — Forward Deployed, ML and AI Engineer at E2open, Bengaluru (~4 YOE). Live AI Systems Topology and Production Telemetry.</title>
+  <title id="t">Kishor Hange — AI Engineer, Generative AI and LLMs, at WiseTech Global (formerly E2open), Bengaluru (3.5+ years). Live AI Systems Topology and Production Telemetry.</title>
   <style>
     @media (max-width: 520px) {{ .topics {{ display: none; }} .satellites {{ opacity: 0.35; }} }}
     @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
@@ -267,8 +267,8 @@ def header(p):
     </g>
 
     <text x="44" y="118" font-family="{SANS}" font-size="62" font-weight="600" letter-spacing="-1.6" fill="{p["name"]}">Kishor Hange{intro(0.1, 0.8, 7)}</text>
-    <text x="44" y="153" font-family="{SANS}" font-size="20" font-weight="500" fill="{p["muted"]}">Forward Deployed · ML &amp; AI Engineer{intro(0.22, 0.8, 5)}</text>
-    <text x="44" y="180" font-family="{SANS}" font-size="15" fill="{p["sub_bright"]}">E2open · Bengaluru · ~4 YOE{intro(0.32, 0.7, 3)}</text>
+    <text x="44" y="153" font-family="{SANS}" font-size="20" font-weight="500" fill="{p["muted"]}">AI Engineer · Generative AI &amp; LLMs{intro(0.22, 0.8, 5)}</text>
+    <text x="44" y="180" font-family="{SANS}" font-size="15" fill="{p["sub_bright"]}">WiseTech Global · Bengaluru · 3.5+ years{intro(0.32, 0.7, 3)}</text>
 
     <!-- smooth animated gradient accent underline sweep -->
     <rect x="44" y="198" width="144" height="2.5" rx="1.25" fill="url(#accentBase)"/>
@@ -345,7 +345,7 @@ def header(p):
 CARDS_SPEC = [
     dict(
         idx=1,
-        kicker="FDE · MCP PLATFORM",
+        kicker="AI AGENTS · MCP PLATFORM",
         title="enterprise-mcp-agent-platform",
         line1="Multi-tenant RBAC/RLS, PII & injection guardrails,",
         line2="SQL/REST/doc connectors, DAG runtime, HITL & K8s.",
@@ -691,8 +691,8 @@ def architecture(p):
 def kpi(p):
     W, H = 960, 116
     cards = [
-        ("−38%", "Inference Latency", "ONNX Runtime &amp; Optimum · E2open", p["accent"]),
-        ("+9.5%", "Classifier Accuracy", "Word2Vec + RF &amp; Fine-Tuned BERT · E2open", p["cyan"]),
+        ("−38%", "Inference Latency", "ONNX Runtime &amp; Optimum · WiseTech Global", p["accent"]),
+        ("+9.5%", "Classifier Accuracy", "Word2Vec + RF &amp; Fine-Tuned BERT · WiseTech Global", p["cyan"]),
     ]
     cw, ch, gap = 470, 112, 16
     xs = [2, 2 + cw + gap]
@@ -734,7 +734,7 @@ def kpi(p):
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
-  <title id="t">Key Impact: -38% Inference Latency at E2open and +9.5% Classifier Accuracy at E2open.</title>
+  <title id="t">Key Impact: -38% Inference Latency and +9.5% Classifier Accuracy at WiseTech Global.</title>
   <style>
     @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
   </style>
@@ -754,14 +754,14 @@ def impact_bento(p):
             "−38% Latency",
             "Production ML Inference",
             "Quantization &amp; pruning via ONNX Runtime",
-            "&amp; Hugging Face Optimum · E2open",
+            "&amp; Hugging Face Optimum · WiseTech Global",
             p["accent"],
         ),
         (
             "+9.5% Accuracy",
             "Document Classification",
             "Word2Vec + Random Forest &amp; fine-tuned",
-            "BERT classification pipelines · E2open",
+            "BERT classification pipelines · WiseTech Global",
             p["cyan"],
         ),
     ]
@@ -806,7 +806,7 @@ def impact_bento(p):
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
-  <title id="t">Production Impact and Experience — E2open Software Engineer (~4 YOE): -38% ML inference latency and +9.5% document classifier accuracy.</title>
+  <title id="t">Production Impact and Experience — WiseTech Global Software Engineer (3.5+ years): -38% ML inference latency and +9.5% document classifier accuracy.</title>
   <style>
     @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
   </style>
@@ -822,12 +822,12 @@ def impact_bento(p):
   <g clip-path="url(#impOuterClip)">
     <text x="24" y="30" font-family="{MONO}" font-size="10.2" font-weight="600" letter-spacing="1.4" fill="{p["muted"]}">PRODUCTION IMPACT &amp; EXPERIENCE</text>
     <g>
-      <circle cx="716" cy="26.5" r="3" fill="{p["emerald"]}"/>
-      <circle cx="716" cy="26.5" r="3" fill="none" stroke="{p["emerald"]}" stroke-width="1.1" opacity="0.8">
+      <circle cx="652" cy="26.5" r="3" fill="{p["emerald"]}"/>
+      <circle cx="652" cy="26.5" r="3" fill="none" stroke="{p["emerald"]}" stroke-width="1.1" opacity="0.8">
         <animate attributeName="r" values="3;8.5;8.5" keyTimes="0;0.55;1" dur="3.0s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="0.7;0;0" keyTimes="0;0.55;1" dur="3.0s" repeatCount="indefinite"/>
       </circle>
-      <text x="936" y="30" text-anchor="end" font-family="{MONO}" font-size="10.2" fill="{p["sub_bright"]}">E2open · Software Engineer · ~4 YOE</text>
+      <text x="936" y="30" text-anchor="end" font-family="{MONO}" font-size="10.2" fill="{p["sub_bright"]}">WiseTech Global · Software Engineer · 3.5+ years</text>
     </g>
     <line x1="24" y1="42" x2="936" y2="42" stroke="{p["border_subtle"]}" stroke-width="1"/>
 

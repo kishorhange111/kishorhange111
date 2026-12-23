@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 176" role="img" aria-labelledby="t">
-  <title id="t">enterprise-mcp-agent-platform — FDE · MCP PLATFORM: RBAC/RLS · HITL · Red-Team Suite</title>
+  <title id="t">enterprise-mcp-agent-platform — AI AGENTS · MCP PLATFORM: RBAC/RLS · HITL · Red-Team Suite</title>
   <style>
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
@@ -27,7 +27,7 @@
     <circle cx="24" cy="24" r="2.6" fill="#B4532F">
       <animate attributeName="opacity" values="0.45;1;0.45" dur="3.6s" begin="0.0s" repeatCount="indefinite"/>
     </circle>
-    <text x="34" y="27.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#B4532F">FDE · MCP PLATFORM</text>
+    <text x="34" y="27.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#B4532F">AI AGENTS · MCP PLATFORM</text>
     <g stroke="#B4532F" stroke-width="1.35" fill="none" opacity="0.88">
       <rect x="374" y="16" width="6" height="6" rx="1.5"/>
       <rect x="383" y="16" width="6" height="6" rx="1.5"/>
