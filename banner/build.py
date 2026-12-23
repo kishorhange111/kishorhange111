@@ -693,10 +693,9 @@ def kpi(p):
     cards = [
         ("−38%", "Inference Latency", "ONNX Runtime &amp; Optimum · E2open", p["accent"]),
         ("+9.5%", "Classifier Accuracy", "Word2Vec + RF &amp; Fine-Tuned BERT · E2open", p["cyan"]),
-        ("CPython", "Open-Source Contributor", "Merged python/cpython#148978", p["emerald"]),
     ]
-    cw, ch, gap = 308, 112, 16
-    xs = [2, 2 + cw + gap, 2 + 2 * (cw + gap)]
+    cw, ch, gap = 470, 112, 16
+    xs = [2, 2 + cw + gap]
     defs = []
     blocks = []
 
@@ -735,7 +734,7 @@ def kpi(p):
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
-  <title id="t">Key Impact: -38% Inference Latency at E2open, +9.5% Classifier Accuracy at E2open, and CPython Open-Source Contributor (merged python/cpython#148978).</title>
+  <title id="t">Key Impact: -38% Inference Latency at E2open and +9.5% Classifier Accuracy at E2open.</title>
   <style>
     @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
   </style>
@@ -765,16 +764,9 @@ def impact_bento(p):
             "BERT classification pipelines · E2open",
             p["cyan"],
         ),
-        (
-            "CPython #148978",
-            "Open-Source &amp; AI Systems",
-            "Merged python/cpython contributor",
-            "alongside production MCP &amp; RAG systems",
-            p["emerald"],
-        ),
     ]
-    cw, ch, gap = 292, 128, 18
-    xs = [24, 24 + cw + gap, 24 + 2 * (cw + gap)]  # 24, 334, 644 -> ends at 936
+    cw, ch, gap = 447, 128, 18
+    xs = [24, 24 + cw + gap]  # 24, 489 -> ends at 936
     top_y = 54
     defs = []
     cols = []
@@ -814,7 +806,7 @@ def impact_bento(p):
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
-  <title id="t">Production Impact and Experience — E2open Software Engineer (~4 YOE): -38% ML inference latency, +9.5% document classifier accuracy, and merged CPython #148978 contributor.</title>
+  <title id="t">Production Impact and Experience — E2open Software Engineer (~4 YOE): -38% ML inference latency and +9.5% document classifier accuracy.</title>
   <style>
     @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
   </style>

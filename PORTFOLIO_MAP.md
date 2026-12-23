@@ -89,5 +89,4 @@ This guide maps **Forward Deployed Engineer (FDE)**, **AI Engineer**, **ML Syste
 
 ## Open Source Contributions
 
-- **python/cpython** — [PR #148978](https://github.com/python/cpython/pull/148978) (**Merged**): `gh-148849: Deprecate http.cookies.BaseCookie.js_output()`
 - **sphinx-doc/sphinx** — [PR #14421](https://github.com/sphinx-doc/sphinx/pull/14421) (**Open**): `Fix #2835: Trigger rebuild when theme files change`
